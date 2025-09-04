@@ -162,9 +162,8 @@ footer {
   align-items: center;
   color: rgb(7, 83, 165);
 }
-
 /* ---------- Мобильный версия ---------- */
-@media (max-width: 320px) {
+@media (max-width: 360px) {
   header {
     flex-direction: column;
     gap: 10px;
