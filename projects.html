@@ -66,50 +66,96 @@
         width: 25px;
       }
 
-      /* ---------- Мобильді (360px дейін) ---------- */
-      @media (max-width: 360px) {
-        .projects {
-          flex-direction: column; /* блоктарды бір бағанда қою */
-          gap: 20px; /* блоктар арасын азайту */
-          align-items: center; /* ортасына қою */
-        }
+/* ---------- Кішкентай мобильді (360px дейін) ---------- */
+@media (max-width: 360px) {
+  .projects {
+    flex-direction: column; /* блоктарды бір бағанда қою */
+    gap: 20px; /* блоктар арасын азайту */
+    align-items: center; /* ортасына қою */
+  }
 
-        .block {
-          width: 280px; /* кішірейту */
-          height: auto; /* биіктігі суретке қарай */
-        }
+  .block {
+    width: 280px; /* кішірейту */
+    height: auto; /* биіктігі суретке қарай */
+  }
 
-        .block img {
-          width: 100%; /* сурет блокқа сыйсын */
-          height: auto;
-        }
+  .block img {
+    width: 100%; /* сурет блокқа сыйсын */
+    height: auto;
+  }
 
-        .block p {
-          font-size: 18px; /* мәтінді кішірейту */
-          bottom: 20px;
-        }
+  .block p {
+    font-size: 18px; /* мәтінді кішірейту */
+    bottom: 20px;
+  }
 
-        .btnn {
-          width: 80px; /* батырма кішірейту */
-          height: 30px;
-          bottom: 20px;
-          margin-left: 35px; /* ортасына қою */
-        }
+  .btnn {
+    width: 80px; /* батырма кішірейту */
+    height: 30px;
+    bottom: 20px;
+    margin-left: 35px; /* ортасына қою */
+  }
 
-        .btnn img {
-          width: 20px;
-        }
+  .btnn img {
+    width: 20px;
+  }
 
-        .project {
-          font-size: 20px; /* негізгі тақырып кішірейту */
-          margin-top: 150px;
-        }
+  .project {
+    font-size: 20px; /* негізгі тақырып кішірейту */
+    margin-top: 150px;
+  }
 
-        .project p {
-          font-size: 16px;
-          bottom: 10px;
-        }
-      }
+  .project p {
+    font-size: 16px;
+    bottom: 10px;
+  }
+}
+
+/* ---------- Орташа мобильді / планшет (361px–768px арасы) ---------- */
+@media (min-width: 361px) and (max-width: 768px) {
+  .projects {
+    flex-direction: column; /* блоктарды бір бағанда қою */
+    gap: 25px; /* блоктар арасын азайту */
+    align-items: center;
+  }
+
+  .block {
+    width: 300px; /* кішірейту */
+    height: auto;
+  }
+
+  .block img {
+    width: 100%; /* сурет блокқа сыйсын */
+    height: auto;
+  }
+
+  .block p {
+    font-size: 20px; /* мәтінді кішірейту */
+    bottom: 15px;
+  }
+
+  .btnn {
+    width: 90px; /* батырма кішірейту */
+    height: 35px;
+    bottom: 20px;
+    margin-left: 40px;
+  }
+
+  .btnn img {
+    width: 22px;
+  }
+
+  .project {
+    font-size: 22px; /* негізгі тақырып кішірейту */
+    margin-top: 160px;
+  }
+
+  .project p {
+    font-size: 18px;
+    bottom: 12px;
+  }
+}
+
     </style>
     <header>
       <div class="logo">
