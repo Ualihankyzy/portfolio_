@@ -1,30 +1,207 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="../src/css/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="../src/css/style.css" />
+  </head>
+  <body>
+    <style>
+      .know {
+        margin-left: 100px;
+      }
+      .hi {
+        line-height: 35px;
+      }
+      .travel {
+        margin-left: 40px;
+      }
+      #home {
+        position: relative;
+        bottom: 70px;
+      }
+      .my_goal {
+        margin-left: 150px;
+        color: rgb(72, 144, 222);
+      }
+      #img1 {
+        margin-top: 100px;
+      }
+      .js {
+        width: 80px;
+        margin-left: 80px;
+        margin-top: 20px;
+      }
+      .box {
+        border: 1px solid rgb(7, 83, 165);
+        width: 250px;
+        border-radius: 5px;
+        height: 130px;
+      }
+      .boxes {
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        margin-top: 50px;
+      }
+      .prof {
+        text-align: center;
+      }
+      .apart {
+        margin-top: 40px;
+      }
+      @media (max-width: 320px) {
+        .know {
+          width: 250px;
+          margin-left: 20px;
+          font-size: 35px;
+          margin-top: 50px;
+        }
+        .hi {
+          line-height: 30px;
+          margin-left: 20px;
+          width: 250px;
+        }
+        .travel {
+          margin-left: 40px;
+          width: 230px;
+        }
+        #home {
+          position: relative;
+          bottom: 70px;
+        }
+        .my_goal {
+          margin-left: 50px;
+          color: rgb(72, 144, 222);
+          text-align: center;
+        }
+        #img1 {
+          margin-top: 0px;
+          margin-left: 80px;
+        }
+        .js {
+          width: 80px;
+          margin-left: 80px;
+          margin-top: 20px;
+        }
+        .box {
+          border: 1px solid rgb(7, 83, 165);
+          width: 250px;
+          border-radius: 5px;
+          height: 130px;
+        }
+        .boxes {
+          display: flex;
+          gap: 50px;
+          justify-content: center;
+          margin-top: 50px;
+          flex-direction: column;
+          margin-left: 32px;
+        }
+        .prof {
+          text-align: center;
+        }
+        .apart {
+          margin-top: 20px;
+          margin-left: 20px;
+        }
+      }
+    </style>
 
     <header>
-       <div class="logo">
+      <div class="logo">
         <h1>SB.</h1>
-       </div>
+        <p onclick=" toggleMenu(this)" class="burger">=</p>
+      </div>
 
-        <div class="head">
-           <div > <img class="icon" src="icons/image.png" alt="">Home</div>
-           <div> <img class="icon" src="icons/image copy.png" alt=""><a href="">About<</a>/div>
-           <div> <img class="icon"  src="icons/image copy 2.png" alt="">Projects</div>
-           <div> <img class="icon" src="icons/image copy 3.png" alt="">Blogs</div> 
-           <button class="btn"><a href="https://github.com/Ualihankyzy"><img src="icons/image copy 5.png" alt="" width="20px"></a></button>
+      <div class="head" id="menu">
+        <div>
+          <img class="icon" src="icons/image.png" alt="" />
+          <a href="index.html">Home</a>
         </div>
+        <div>
+          <img
+            class="icon"
+            src="icons/vecteezy_a-white-person-avatar-icon-on-a-black-background_51814104.png"
+            alt=""
+          /><a href="about.html">About</a>
+        </div>
+        <div>
+          <img
+            class="icon"
+            src="icons/vecteezy_a-white-person-avatar-icon-on-a-black-background_51814104.png"
+            alt=""
+          /><a href="projects.html">Projects</a> 
+        </div>
+
+        <button class="btn">
+          <a href="https://github.com/Ualihankyzy"
+            ><img
+              src="icons/vecteezy_white-chain-link-isolated-on-a-transparent-background_60422598.png"
+              alt=""
+              width="20px"
+          /></a>
+        </button>
+      </div>
     </header>
 
-   
+    <main class="home" id="home">
+      <div class="main1">
+        <h1 class="know">Know Who <span>I'm</span></h1>
+        <div class="hi">
+          Hi everyone, I am <span>Sharipkhan Aqgul</span> from Kazakhstan,
+          Taraz. I am a student at <span>Zhambyl Innovation High College</span>.
+          I am learning web development and programming. I am passionate about
+          creating useful and creative projects.
+        </div>
 
+        <div>
+          <p class="apart">
+            Apart from coding, some other activities that I love to do: <br />
+          </p>
+          <p class="travel">
+            1) Learning new things 💡 <br />
+            2) Writing tech blogs ✍️ <br />
+            3) Exploring new technologies 🔍
+          </p>
+        </div>
+
+        <div class="my_goal">
+          "My goal is to create projects that are useful!"<br />
+          -Aqgul
+        </div>
+      </div>
+      <div>
+        <img id="img1" class="img1" src="images/image copy 6.png" alt="" />
+      </div>
+    </main>
+
+    <main>
+      <h1 class="prof">
+        Professional <span>Skillset</span> and <span>Tools</span>
+      </h1>
+      <div class="boxes">
+        <div class="box"><img class="js" src="icons/html.png" alt="" /></div>
+        <div class="box"><img class="js" src="icons/css-3.png" alt="" /></div>
+        <div class="box"><img class="js" src="icons/js.png" alt="" /></div>
+        <div class="box"><img class="js" src="icons/logo.png" alt="" /></div>
+      </div>
+      <div class="boxes">
+        <div class="box">
+          <img class="js" src="icons/adobe-photoshop (1).png" alt="" />
+        </div>
+        <div class="box">
+          <img class="js" src="icons/adobe-illustrator (2).png" alt="" />
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Designed and Developed by Sharipkhan Aqgul</p>
+      <p>Copyright © 2025 SB</p>
+    </footer>
 
     <script src="js/script.js"></script>
-</body>
+  </body>
 </html>

@@ -3,23 +3,48 @@ body {
   padding: 0;
   background-color: rgb(222, 240, 255);
 }
+
+.scrolling-text {
+  overflow: hidden;
+  white-space: nowrap;
+  border: 2px solid #fff;
+  padding: 10px 20px;
+  font-size: 24px;
+}
+
+.scrolling-text span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
 a {
   text-decoration: none;
-  color: rgb(222, 240, 255);
+  color: rgb(7, 83, 165);
 }
 header {
   display: flex;
   gap: 600px;
   justify-content: center;
-  color: rgb(222, 240, 255);
+  color: rgb(7, 83, 165);
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   z-index: 1000;
-  background-color: rgb(7, 83, 165);
+  background-color: rgba(7, 83, 165, 0.199);
 }
 header.scrolled {
+  background-color: rgba(7, 83, 165, 0.199);
   backdrop-filter: blur(10px);
 }
 .head {
@@ -44,7 +69,7 @@ header.scrolled {
   border: 2px solid rgb(222, 240, 255);
 }
 .logo h1 {
-  color: rgb(222, 240, 255);
+  color: rgb(7, 83, 165);
 }
 .burger {
   display: none;
@@ -213,6 +238,7 @@ footer {
   height: 70px;
   text-align: center;
   align-items: center;
+  color: rgb(7, 83, 165);
 }
 
 @media (max-width: 320px) {

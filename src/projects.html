@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../src/css/style.css" />
+  </head>
+  <body>
+    <style>
+      .project {
+        margin-top: 150px;
+        font-size: 25px;
+        text-align: center;
+      }
+      .project p {
+        font-size: 20px;
+        position: relative;
+        bottom: 20px;
+      }
+      .block {
+        width: 400px;
+        height: 370px;
+        border: 1px solid rgb(7, 83, 165);
+        border-radius: 5px;
+      }
+      .block img {
+        width: 400px;
+      }
+      .projects {
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+      }
+      .btnn {
+        background-color: rgb(7, 83, 165);
+        width: 100px;
+        height: 30px;
+        border: none;
+        border-radius: 5px;
+        position: relative;
+        bottom: 40px;
+        margin-left: 65px;
+      }
+      .block p {
+        text-align: center;
+        font-size: 25px;
+        position: relative;
+        bottom: 40px;
+      }
+      .btnn img {
+        width: 25px;
+      }
+      .buttons {
+        display: flex;
+      }
+      .btnn {
+        color: white;
+      }
+      @media (max-width: 320px) {
+        .projects {
+          flex-direction: column; /* блоктарды бір бағанда қою */
+          gap: 20px; /* блоктар арасын азайту */
+          align-items: center; /* ортасына қою */
+        }
+     
+
+        .block {
+          width: 280px; /* кішірейту */
+          height: auto; /* биіктігі суретке қарай */
+        }
+
+        .block img {
+          width: 100%; /* сурет блокқа сыйсын */
+          height: auto;
+        }
+
+        .btnn {
+          width: 80px; /* батырма кішірейту */
+          height: 30px;
+          bottom: 20px;
+          margin-left: 35px; /* ортасына қою */
+        }
+        .btnn img {
+          width: 20px;
+        }
+
+        .block p {
+          font-size: 18px; /* мәтінді кішірейту */
+          bottom: 20px;
+        }
+
+        .project {
+          font-size: 20px; /* негізгі тақырып кішірейту */
+          margin-top: 200px;
+        }
+
+        .project p {
+          font-size: 16px;
+          bottom: 10px;
+        }
+      }
+    </style>
+    <header>
+      <div class="logo">
+        <h1>SB.</h1>
+        <p onclick=" toggleMenu(this)" class="burger">=</p>
+      </div>
+
+      <div class="head" id="menu">
+        <div>
+          <img class="icon" src="icons/image.png" alt="" />
+          <a href="index.html">Home</a>
+        </div>
+        <div>
+          <img
+            class="icon"
+            src="icons/vecteezy_a-white-person-avatar-icon-on-a-black-background_51814104.png"
+            alt=""
+          /><a href="about.html">About</a>
+        </div>
+        <div>
+          <img
+            class="icon"
+            src="icons/vecteezy_a-white-person-avatar-icon-on-a-black-background_51814104.png"
+            alt=""
+          />
+          <a href="projects.html">Projects</a>
+        </div>
+
+        <button class="btn">
+          <a href="https://github.com/Ualihankyzy"
+            ><img
+              src="icons/vecteezy_white-chain-link-isolated-on-a-transparent-background_60422598.png"
+              alt=""
+              width="20px"
+          /></a>
+        </button>
+      </div>
+    </header>
+
+    <section class="project">
+      <h1>My Recent <span>Works</span></h1>
+      <p>Here are a few projects I've worked on recently</p>
+    </section>
+
+    <section class="projects">
+      <div class="block">
+        <img
+          src="images/ChatGPT_Image_3_сент._2025_г.__15_26_10-removebg-preview.png"
+          alt=""
+        />
+        <p>Ceramic Soul</p>
+        <div class="buttons">
+          <a href="https://ualihankyzy.github.io/ceramic_soul/">
+            <button class="btnn">
+              <img class="iconn" src="icons/github.png" alt="" /></button
+          ></a>
+          <a href="https://github.com/Ualihankyzy/ceramic_soul">
+            <button class="btnn">Demo</button></a
+          >
+        </div>
+      </div>
+
+      <div class="block">
+        <img
+          src="images/ChatGPT_Image_3_сент._2025_г.__15_17_27-removebg-preview.png "
+          alt=""
+        />
+        <p class="ceramic">PeakStep</p>
+        <div class="buttons">
+          <a href="https://ualihankyzy.github.io/client/">
+            <button class="btnn">
+              <img class="iconn" src="icons/github.png" alt="" /></button
+          ></a>
+          <a href="https://github.com/Ualihankyzy/client">
+            <button class="btnn">Demo</button></a
+          >
+        </div>
+      </div>
+
+      <div class="block">
+        <img
+          src="images/ChatGPT_Image_3_сент._2025_г.__15_33_34-removebg-preview.png "
+          alt=""
+        />
+        <p>Flowers</p>
+        <div class="buttons">
+          <a href="https://ualihankyzy.github.io/flowers_project/">
+            <button class="btnn">
+              <img class="iconn" src="icons/github.png" alt="" /></button
+          ></a>
+          <a href="https://github.com/Ualihankyzy/flowers_project">
+            <button class="btnn">Demo</button></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Designed and Developed by Sharipkhan Aqgul</p>
+      <p>Copyright © 2025 SB</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
