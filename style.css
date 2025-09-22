@@ -5,29 +5,6 @@ body {
   background-color: rgb(222, 240, 255);
 }
 
-.scrolling-text {
-  overflow: hidden;
-  white-space: nowrap;
-  border: 2px solid #fff;
-  padding: 10px 20px;
-  font-size: 24px;
-}
-
-.scrolling-text span {
-  display: inline-block;
-  padding-left: 100%;
-  animation: scroll 10s linear infinite;
-}
-
-@keyframes scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-100%);
-  }
-}
-
 a {
   text-decoration: none;
   color: rgb(7, 83, 165);
@@ -83,7 +60,6 @@ header.scrolled {
   display: none;
 }
 
-/* ---------- main1 ---------- */
 .main1 {
   margin-left: 100px;
   font-size: 22px;
@@ -106,7 +82,6 @@ span {
   margin-top: 100px;
 }
 
-/* ---------- main2 ---------- */
 .home2 {
   display: flex;
   margin-top: 60px;
@@ -129,7 +104,6 @@ span {
   margin-top: 50px;
 }
 
-/* ---------- main3 ---------- */
 .text3 {
   font-size: 42px;
   text-align: center;
@@ -150,7 +124,29 @@ span {
   width: 30px;
 }
 
-/* ---------- footer ---------- */
+.scrolling-text {
+  overflow: hidden;
+  white-space: nowrap;
+  border: 2px solid #fff;
+  padding: 10px 20px;
+  font-size: 24px;
+}
+
+.scrolling-text span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
 footer {
   display: flex;
   background-color: rgba(7, 83, 165, 0.199);
@@ -161,7 +157,8 @@ footer {
   text-align: center;
   align-items: center;
   color: rgb(7, 83, 165);
-} /* ---------- Мобильді және кіші планшет ---------- */
+}
+
 @media (max-width: 768px) {
   /* Header */
   header {
@@ -274,7 +271,6 @@ footer {
   }
 }
 
-/* ---------- Шағын смартфондар (320px–480px) ---------- */
 @media (max-width: 480px) {
   .main1 {
     font-size: 18px;
@@ -301,7 +297,6 @@ footer {
   }
 }
 
-/* ---------- Ең кіші смартфондар (320px) ---------- */
 @media (max-width: 360px) {
   .main1 {
     font-size: 16px;

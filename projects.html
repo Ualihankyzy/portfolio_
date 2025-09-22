@@ -8,48 +8,41 @@
   </head>
   <body>
     <style>
-      /* ---------- Десктоп ---------- */
       .project {
         margin-top: 150px;
         font-size: 25px;
         text-align: center;
       }
-
       .project p {
         font-size: 20px;
         position: relative;
         bottom: 20px;
       }
-
       .projects {
-        display: flex;
-        gap: 50px;
-        justify-content: center;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        justify-items: center;
       }
-
       .block {
         width: 400px;
         height: 370px;
         border: 1px solid rgb(7, 83, 165);
         border-radius: 5px;
       }
-
       .block img {
         width: 400px;
         height: auto;
       }
-
       .block p {
         text-align: center;
         font-size: 25px;
         position: relative;
         bottom: 40px;
       }
-
       .buttons {
         display: flex;
       }
-
       .btnn {
         background-color: rgb(7, 83, 165);
         width: 100px;
@@ -61,108 +54,92 @@
         margin-left: 65px;
         color: white;
       }
-
       .btnn img {
         width: 25px;
       }
+      .ceramic {
+        margin-top: 40px;
+      }
+      @media (max-width: 360px) {
+        .projects {
+          grid-template-columns: 1fr;
+          gap: 20px;
+          justify-items: center;
+        }
+        .block {
+          width: 280px;
+          height: auto;
+        }
+        .block img {
+          width: 100%;
+          height: auto;
+        }
+        .block p {
+          font-size: 18px;
+          bottom: 20px;
+        }
+        .btnn {
+          width: 80px;
+          height: 30px;
+          bottom: 20px;
+          margin-left: 35px;
+        }
+        .btnn img {
+          width: 20px;
+        }
+        .project {
+          font-size: 20px;
+          margin-top: 150px;
+        }
+        .project p {
+          font-size: 16px;
+          bottom: 10px;
+        }
+      }
 
-/* ---------- Кішкентай мобильді (360px дейін) ---------- */
-@media (max-width: 360px) {
-  .projects {
-    flex-direction: column; /* блоктарды бір бағанда қою */
-    gap: 20px; /* блоктар арасын азайту */
-    align-items: center; /* ортасына қою */
-  }
-
-  .block {
-    width: 280px; /* кішірейту */
-    height: auto; /* биіктігі суретке қарай */
-  }
-
-  .block img {
-    width: 100%; /* сурет блокқа сыйсын */
-    height: auto;
-  }
-
-  .block p {
-    font-size: 18px; /* мәтінді кішірейту */
-    bottom: 20px;
-  }
-
-  .btnn {
-    width: 80px; /* батырма кішірейту */
-    height: 30px;
-    bottom: 20px;
-    margin-left: 35px; /* ортасына қою */
-  }
-
-  .btnn img {
-    width: 20px;
-  }
-
-  .project {
-    font-size: 20px; /* негізгі тақырып кішірейту */
-    margin-top: 150px;
-  }
-
-  .project p {
-    font-size: 16px;
-    bottom: 10px;
-  }
-}
-
-/* ---------- Орташа мобильді / планшет (361px–768px арасы) ---------- */
-@media (min-width: 361px) and (max-width: 768px) {
-  .projects {
-    flex-direction: column; /* блоктарды бір бағанда қою */
-    gap: 25px; /* блоктар арасын азайту */
-    align-items: center;
-  }
-
-  .block {
-    width: 300px; /* кішірейту */
-    height: auto;
-  }
-
-  .block img {
-    width: 100%; /* сурет блокқа сыйсын */
-    height: auto;
-  }
-
-  .block p {
-    font-size: 20px; /* мәтінді кішірейту */
-    bottom: 15px;
-  }
-
-  .btnn {
-    width: 90px; /* батырма кішірейту */
-    height: 35px;
-    bottom: 20px;
-    margin-left: 40px;
-  }
-
-  .btnn img {
-    width: 22px;
-  }
-
-  .project {
-    font-size: 22px; /* негізгі тақырып кішірейту */
-    margin-top: 160px;
-  }
-
-  .project p {
-    font-size: 18px;
-    bottom: 12px;
-  }
-}
-
+      @media (min-width: 361px) and (max-width: 768px) {
+        .projects {
+          grid-template-columns: 1fr;
+          gap: 25px;
+          justify-items: center;
+        }
+        .block {
+          width: 300px;
+          height: auto;
+        }
+        .block img {
+          width: 100%;
+          height: auto;
+        }
+        .block p {
+          font-size: 20px;
+          bottom: 15px;
+        }
+        .btnn {
+          width: 90px;
+          height: 35px;
+          bottom: 20px;
+          margin-left: 40px;
+        }
+        .btnn img {
+          width: 22px;
+        }
+        .project {
+          font-size: 22px;
+          margin-top: 160px;
+        }
+        .project p {
+          font-size: 18px;
+          bottom: 12px;
+        }
+      }
     </style>
+
     <header>
       <div class="logo">
         <h1>SB.</h1>
         <p onclick=" toggleMenu(this)" class="burger">=</p>
       </div>
-
       <div class="head" id="menu">
         <div>
           <img class="icon" src="icons/image.png" alt="" />
@@ -183,14 +160,14 @@
           />
           <a href="projects.html">Projects</a>
         </div>
-
         <button class="btn">
-          <a href="https://github.com/Ualihankyzy"
-            ><img
+          <a href="https://github.com/Ualihankyzy">
+            <img
               src="icons/vecteezy_white-chain-link-isolated-on-a-transparent-background_60422598.png"
               alt=""
               width="20px"
-          /></a>
+            />
+          </a>
         </button>
       </div>
     </header>
@@ -210,11 +187,12 @@
         <div class="buttons">
           <a href="https://ualihankyzy.github.io/ceramic_soul/">
             <button class="btnn">
-              <img class="iconn" src="icons/github.png" alt="" /></button
-          ></a>
+              <img class="iconn" src="icons/github.png" alt="" />
+            </button>
+          </a>
           <a href="https://github.com/Ualihankyzy/ceramic_soul">
-            <button class="btnn">Demo</button></a
-          >
+            <button class="btnn">Demo</button>
+          </a>
         </div>
       </div>
 
@@ -227,11 +205,12 @@
         <div class="buttons">
           <a href="https://ualihankyzy.github.io/client/">
             <button class="btnn">
-              <img class="iconn" src="icons/github.png" alt="" /></button
-          ></a>
+              <img class="iconn" src="icons/github.png" alt="" />
+            </button>
+          </a>
           <a href="https://github.com/Ualihankyzy/client">
-            <button class="btnn">Demo</button></a
-          >
+            <button class="btnn">Demo</button>
+          </a>
         </div>
       </div>
 
@@ -244,11 +223,31 @@
         <div class="buttons">
           <a href="https://ualihankyzy.github.io/flowers_project/">
             <button class="btnn">
-              <img class="iconn" src="icons/github.png" alt="" /></button
-          ></a>
+              <img class="iconn" src="icons/github.png" alt="" />
+            </button>
+          </a>
           <a href="https://github.com/Ualihankyzy/flowers_project">
-            <button class="btnn">Demo</button></a
-          >
+            <button class="btnn">Demo</button>
+          </a>
+        </div>
+      </div>
+
+      <div class="block">
+        <img
+          style="margin-top: 20px"
+          src="images/macbook-removebg-preview.png"
+          alt=""
+        />
+        <p class="ceramic">Flowers</p>
+        <div class="buttons">
+          <a href="https://ualihankyzy.github.io/flowers_project/">
+            <button class="btnn">
+              <img class="iconn" src="icons/github.png" alt="" />
+            </button>
+          </a>
+          <a href="https://github.com/Ualihankyzy/flowers_project">
+            <button class="btnn">Demo</button>
+          </a>
         </div>
       </div>
     </section>
